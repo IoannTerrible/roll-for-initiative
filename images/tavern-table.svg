@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <!-- wall and table -->
+  <rect width="480" height="320" fill="#2b1c13"/>
+  <rect y="190" width="480" height="130" fill="#6b4226"/>
+  <g stroke="#53321c" stroke-width="3">
+    <line x1="0" y1="232" x2="480" y2="232"/>
+    <line x1="0" y1="276" x2="480" y2="276"/>
+  </g>
+  <rect y="186" width="480" height="8" fill="#7d4f2e"/>
+  <!-- candle -->
+  <rect x="58" y="120" width="22" height="70" rx="3" fill="#efe2c0"/>
+  <path d="M69 92 C60 106 62 116 69 118 C76 116 78 106 69 92 Z" fill="#f0b93a"/>
+  <circle cx="69" cy="112" r="40" fill="#f0b93a" opacity="0.12"/>
+  <!-- sword -->
+  <g transform="rotate(-12 300 230)">
+    <rect x="250" y="222" width="190" height="12" rx="2" fill="#c9cdd2"/>
+    <polygon points="440,222 462,228 440,234" fill="#c9cdd2"/>
+    <rect x="236" y="208" width="12" height="40" rx="3" fill="#8a6a2f"/>
+    <rect x="196" y="223" width="42" height="10" rx="4" fill="#4a2c19"/>
+    <circle cx="192" cy="228" r="8" fill="#8a6a2f"/>
+  </g>
+  <!-- d20 -->
+  <g transform="translate(120 140)">
+    <ellipse cx="60" cy="118" rx="58" ry="10" fill="#000" opacity="0.35"/>
+    <polygon points="60,0 112,30 112,90 60,120 8,90 8,30" fill="#b3261e" stroke="#5c0f0b" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="60,26 94,86 26,86" fill="#d2443a" stroke="#5c0f0b" stroke-width="2.5" stroke-linejoin="round"/>
+    <g stroke="#5c0f0b" stroke-width="2.5">
+      <line x1="60" y1="26" x2="60" y2="0"/>
+      <line x1="60" y1="26" x2="8" y2="30"/>
+      <line x1="60" y1="26" x2="112" y2="30"/>
+      <line x1="94" y1="86" x2="112" y2="30"/>
+      <line x1="94" y1="86" x2="112" y2="90"/>
+      <line x1="94" y1="86" x2="60" y2="120"/>
+      <line x1="26" y1="86" x2="8" y2="30"/>
+      <line x1="26" y1="86" x2="8" y2="90"/>
+      <line x1="26" y1="86" x2="60" y2="120"/>
+    </g>
+    <text x="60" y="75" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="28" fill="#fff">20</text>
+  </g>
+</svg>

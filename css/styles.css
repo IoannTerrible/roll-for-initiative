@@ -1,0 +1,287 @@
+/* Roll for Initiative - shared styles.
+   Mobile-first: the base rules are for phones, media queries add wider layouts. */
+
+:root {
+  --bg: #1d1410;
+  --wood: #3a2618;
+  --wood-light: #4f3522;
+  --parchment: #f2e4c4;
+  --parchment-dark: #e3cfa3;
+  --ink: #2a1d14;
+  --muted: #6b5a48;
+  --accent: #9b1c1c;
+  --accent-dark: #761212;
+  --gold: #f0b93a;
+  --ok: #2f7d3a;
+  --error: #b3261e;
+  --focus: #ffd56b;
+  --radius: 10px;
+  --font-head: "Cinzel", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  color: var(--parchment);
+  background: var(--bg);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-head);
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+a {
+  color: var(--gold);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* ---- Header and navigation ---- */
+
+.site-header {
+  background: var(--wood);
+  border-bottom: 3px solid var(--accent);
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+
+.site-title {
+  font-family: var(--font-head);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--parchment);
+  text-decoration: none;
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.site-nav a {
+  display: block;
+  padding: 6px 12px;
+  border-radius: var(--radius);
+  color: var(--parchment);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.site-nav a:hover {
+  background: var(--wood-light);
+}
+
+.site-nav a[aria-current="page"] {
+  background: var(--accent);
+}
+
+/* ---- Main area ---- */
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.page-intro {
+  max-width: 70ch;
+  margin-bottom: 24px;
+}
+
+.panel {
+  background: var(--parchment);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.panel a {
+  color: var(--accent);
+}
+
+/* ---- Home page ---- */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+}
+
+.hero-text p {
+  max-width: 55ch;
+  margin: 0 0 20px;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 3px solid var(--wood-light);
+}
+
+.steps {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.steps li + li {
+  margin-top: 8px;
+}
+
+.link-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.link-card {
+  flex: 1 1 240px;
+  padding: 16px 20px;
+  border-radius: var(--radius);
+  background: var(--wood);
+  border: 2px solid var(--wood-light);
+  color: var(--parchment);
+  text-decoration: none;
+}
+
+.link-card:hover {
+  border-color: var(--gold);
+}
+
+.link-card h3 {
+  color: var(--gold);
+}
+
+.link-card p {
+  margin: 0;
+}
+
+.how-to summary {
+  font-family: var(--font-head);
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.how-to ol {
+  margin: 12px 0 0;
+}
+
+/* ---- Buttons ---- */
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #fff;
+  font: 600 1rem var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--accent);
+}
+
+.btn-secondary:hover {
+  background: var(--parchment-dark);
+  color: var(--accent-dark);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ---- Footer ---- */
+
+.site-footer {
+  background: var(--wood);
+  font-size: 0.85rem;
+  color: var(--parchment-dark);
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+/* ---- Wider screens ---- */
+
+@media (min-width: 900px) {
+  .hero {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .hero-text {
+    flex: 1;
+  }
+
+  .hero-image {
+    width: 50%;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+}

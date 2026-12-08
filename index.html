@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roll for Initiative</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-title" href="index.html">Roll for Initiative</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="characters.html">Characters</a></li>
+          <li><a href="combat.html">Combat</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-text">
+        <h1 id="heroTitle">Roll for Initiative</h1>
+        <p>
+          A small helper for fifth edition Dungeons &amp; Dragons. Make your heroes and their enemies,
+          pick one of each and play out the fight turn by turn, with the dice rolled for you.
+        </p>
+        <a class="btn" href="characters.html">Create a character</a>
+      </div>
+      <img class="hero-image" src="images/tavern-table.svg" width="480" height="320"
+           alt="A red twenty-sided die and a short sword lying on a wooden tavern table">
+    </section>
+
+    <section class="panel" aria-labelledby="fightTitle">
+      <h2 id="fightTitle">How a fight works in 5e</h2>
+      <ol class="steps">
+        <li><strong>Initiative.</strong> Everyone rolls a d20 and adds their Dexterity modifier. The highest total acts first.</li>
+        <li><strong>Attack roll.</strong> On your turn you roll a d20 and add your attack bonus. If the total is equal to or higher than the target's Armor Class (AC), you hit.</li>
+        <li><strong>Damage.</strong> A hit rolls the weapon's damage die and adds the damage bonus. The target loses that many hit points (HP).</li>
+        <li><strong>Critical hits.</strong> A natural 20 on the d20 always hits and doubles the damage dice. A natural 1 always misses.</li>
+        <li><strong>The end.</strong> A creature at 0 HP is out of the fight.</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="pagesTitle">
+      <h2 id="pagesTitle">Where to go</h2>
+      <div class="link-cards">
+        <a class="link-card" href="characters.html">
+          <h3>Characters</h3>
+          <p>Create heroes and enemies with their HP, Armor Class and attack. They stay saved in this browser.</p>
+        </a>
+        <a class="link-card" href="combat.html">
+          <h3>Combat</h3>
+          <p>Pick a hero and an enemy and see who wins. There is also a die for any other roll.</p>
+        </a>
+        <a class="link-card" href="https://www.dndbeyond.com/srd" target="_blank" rel="noopener">
+          <h3>Rules reference (SRD)</h3>
+          <p>The free official System Reference Document 5.2.1. Opens in a new tab.</p>
+        </a>
+      </div>
+    </section>
+
+    <details class="panel how-to">
+      <summary>How to use this site</summary>
+      <ol>
+        <li>Open <a href="characters.html">Characters</a> and fill in the form for at least one hero and one enemy, or press Load example to add a wizard and a giant rat.</li>
+        <li>Open <a href="combat.html">Combat</a> and choose who fights.</li>
+        <li>Your characters are kept in this browser, so they are still there next time you visit.</li>
+      </ol>
+    </details>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC,
+        available at <a href="https://www.dndbeyond.com/srd">https://www.dndbeyond.com/srd</a>.
+        The SRD 5.2.1 is licensed under the
+        <a href="https://creativecommons.org/licenses/by/4.0/legalcode">Creative Commons Attribution 4.0 International License</a>.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
