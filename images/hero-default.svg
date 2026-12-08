@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="50" fill="#2f4f3a"/>
+  <!-- sword behind the shield -->
+  <g transform="rotate(35 50 50)">
+    <rect x="47" y="8" width="6" height="64" rx="2" fill="#c9cdd2"/>
+    <rect x="38" y="68" width="24" height="6" rx="2" fill="#8a6a2f"/>
+    <rect x="47" y="74" width="6" height="14" rx="2" fill="#5a3b1c"/>
+  </g>
+  <!-- shield -->
+  <path d="M30 26 L70 26 L70 52 C70 68 60 78 50 84 C40 78 30 68 30 52 Z" fill="#9b1c1c" stroke="#f0b93a" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M50 34 L50 74 M36 46 L64 46" stroke="#f0b93a" stroke-width="5" stroke-linecap="round"/>
+</svg>

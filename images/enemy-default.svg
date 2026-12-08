@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="50" fill="#3a1f2a"/>
+  <!-- horns -->
+  <path d="M30 40 C20 30 20 16 26 10 C28 22 34 28 40 32 Z" fill="#d8cdb4"/>
+  <path d="M70 40 C80 30 80 16 74 10 C72 22 66 28 60 32 Z" fill="#d8cdb4"/>
+  <!-- hooded head -->
+  <path d="M24 92 C24 56 34 30 50 30 C66 30 76 56 76 92 Z" fill="#1c1016"/>
+  <!-- glowing eyes -->
+  <path d="M36 56 L46 60 L36 62 Z" fill="#ff5a3c"/>
+  <path d="M64 56 L54 60 L64 62 Z" fill="#ff5a3c"/>
+  <circle cx="41" cy="59" r="8" fill="#ff5a3c" opacity="0.15"/>
+  <circle cx="59" cy="59" r="8" fill="#ff5a3c" opacity="0.15"/>
+  <!-- jagged mouth -->
+  <path d="M40 74 L44 70 L48 74 L52 70 L56 74 L60 70" stroke="#ff5a3c" stroke-width="2" fill="none" stroke-linejoin="round"/>
+</svg>
