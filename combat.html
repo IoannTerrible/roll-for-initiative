@@ -44,6 +44,23 @@
             <select id="enemySelect"></select>
           </div>
         </div>
+        <div class="form-actions">
+          <button type="button" class="btn" id="startBattle">Start battle</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="battleSection" aria-labelledby="battleTitle" hidden>
+      <h2 id="battleTitle">Battle</h2>
+      <div class="battle-grid">
+        <div>
+          <p class="turn-line" id="turnLine" aria-live="polite"></p>
+          <div class="form-actions">
+            <button type="button" class="btn" id="nextTurn">Next turn</button>
+            <button type="button" class="btn btn-secondary" id="restartBattle">Restart</button>
+          </div>
+        </div>
+        <pre class="battle-log" id="battleLog" tabindex="0" aria-label="Battle log"></pre>
       </div>
     </section>
 

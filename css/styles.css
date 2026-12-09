@@ -426,6 +426,45 @@ main {
   gap: 12px 20px;
 }
 
+.battle-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.turn-line {
+  margin: 0;
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.battle-log {
+  margin: 0;
+  height: 220px;
+  overflow-y: auto;
+  padding: 12px;
+  border-radius: 6px;
+  background: var(--wood);
+  color: var(--parchment);
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+}
+
+.character-card.is-active {
+  outline: 4px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.character-card.is-defeated {
+  opacity: 0.6;
+  filter: grayscale(1);
+}
+
+.character-card.is-defeated .hp-fill {
+  background: var(--error);
+}
+
 /* ---- Buttons ---- */
 
 .btn {
@@ -500,6 +539,11 @@ main {
 
   .form-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .battle-grid {
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
   }
 }
 
