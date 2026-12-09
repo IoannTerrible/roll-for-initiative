@@ -32,7 +32,7 @@ function makeElement(tag, className, text) {
 
 // options.currentHp - HP shown on the bar, full HP if not given
 // options.onDelete - if given, the card gets a Delete button that calls it
-export function createCharacterCard(character, options = {}) {
+function createCharacterCard(character, options = {}) {
   const currentHp = options.currentHp ?? character.maxHp;
   const card = makeElement('article', `character-card is-${character.type}`);
 

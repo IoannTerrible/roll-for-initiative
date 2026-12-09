@@ -1,9 +1,9 @@
 // storage.js - saving and loading characters in localStorage.
 // All characters are kept as one array under one key.
 
-export const STORAGE_KEY = 'rfi.characters';
+const STORAGE_KEY = 'rfi.characters';
 
-export function loadCharacters() {
+function loadCharacters() {
   const saved = localStorage.getItem(STORAGE_KEY);
   if (saved === null) {
     return [];
@@ -17,6 +17,6 @@ export function loadCharacters() {
   }
 }
 
-export function saveCharacters(characters) {
+function saveCharacters(characters) {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(characters));
 }

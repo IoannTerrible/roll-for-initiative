@@ -1,9 +1,8 @@
 // characters.js - the Characters page: the create form, the two card rows,
 // deleting characters and the Load example button.
 
-import { loadCharacters, saveCharacters } from './storage.js';
-import { validateCharacter, enemyDisplayName } from './validation.js';
-import { createCharacterCard } from './cards.js';
+// Uses loadCharacters/saveCharacters (storage.js), validateCharacter/enemyDisplayName
+// (validation.js) and createCharacterCard (cards.js). characters.html loads those first.
 
 // The two example characters. The Giant Rat stats come from the SRD 5.2.1.
 const EXAMPLE_CHARACTERS = [

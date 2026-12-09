@@ -1,7 +1,7 @@
 // validation.js - rules the form cannot check with HTML attributes.
 
 // Two heroes cannot have the same name. Returns an error message or null.
-export function validateCharacter(character, savedCharacters) {
+function validateCharacter(character, savedCharacters) {
   if (character.type !== 'hero') {
     return null;
   }
@@ -15,7 +15,7 @@ export function validateCharacter(character, savedCharacters) {
 }
 
 // Enemies may share a name, so the third "Goblin" becomes "Goblin 3".
-export function enemyDisplayName(name, savedCharacters) {
+function enemyDisplayName(name, savedCharacters) {
   const enemyNames = savedCharacters
     .filter((saved) => saved.type === 'enemy')
     .map((saved) => saved.name.toLowerCase());

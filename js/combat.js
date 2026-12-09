@@ -1,8 +1,8 @@
 // combat.js - the Combat page: checks that there is someone to fight and lets
 // the visitor pick one hero and one enemy from the saved characters.
 
-import { loadCharacters } from './storage.js';
-import { createCharacterCard } from './cards.js';
+// Uses loadCharacters (storage.js) and createCharacterCard (cards.js).
+// combat.html loads those first.
 
 const notice = document.getElementById('combatNotice');
 const picker = document.getElementById('fighterPicker');

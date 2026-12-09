@@ -14,13 +14,7 @@ Final project for Web Programming I.
 
 ## Running it
 
-The JavaScript uses ES modules, so the pages have to be served over `http://`, not opened with a double click. Use the VS Code Live Server extension, or from this folder:
-
-```
-python -m http.server 8000
-```
-
-and open http://localhost:8000.
+Open `index.html` in a browser. No build step and no server are needed.
 
 ## Rules content
 
