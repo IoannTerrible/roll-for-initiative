@@ -68,6 +68,34 @@
       <h2 id="fightersTitle">Fighters</h2>
       <div class="card-row" id="fighterCards"></div>
     </section>
+
+    <section class="dice-tray" id="diceTray" aria-labelledby="diceTitle">
+      <h2 id="diceTitle">Dice</h2>
+      <p>Need another roll? Pick a die and click it, or press Enter on it.</p>
+
+      <fieldset class="die-picker">
+        <legend>Pick a die</legend>
+        <label><input type="radio" name="dieType" value="4"><span>d4</span></label>
+        <label><input type="radio" name="dieType" value="6"><span>d6</span></label>
+        <label><input type="radio" name="dieType" value="8"><span>d8</span></label>
+        <label><input type="radio" name="dieType" value="10"><span>d10</span></label>
+        <label><input type="radio" name="dieType" value="12"><span>d12</span></label>
+        <label><input type="radio" name="dieType" value="20" checked><span>d20</span></label>
+      </fieldset>
+
+      <div class="die-stage">
+        <div class="die-ring" aria-hidden="true"></div>
+        <button type="button" class="die" data-sides="20" aria-label="Roll a d20">
+          <span class="die-body"></span>
+        </button>
+        <div class="die-shadow" aria-hidden="true"></div>
+      </div>
+
+      <p class="die-result" id="dieResult" aria-live="polite">Click the die to roll</p>
+
+      <h3 class="history-title">Last rolls</h3>
+      <ol class="roll-history" id="rollHistory"></ol>
+    </section>
   </main>
 
   <footer class="site-footer">
